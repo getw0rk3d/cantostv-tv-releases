@@ -1,7 +1,7 @@
 {
-  "versionCode": 167,
-  "versionName": "1.4.149",
+  "versionCode": 168,
+  "versionName": "1.4.150",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "796960d904827706cbf6156619fedb4c7b2a6c86e0d4ab2a2b17728ef749f734",
-  "releaseNotes": "Channel lists show each channel's full name and the full title of what is on now, in the player, on Live TV and in Search, instead of cutting it off."
+  "sha256": "9d2240a5134d5a483c463bac916f9695edd7b87257043862a826d9b2d73358b6",
+  "releaseNotes": "Movie and series pages now close the connection they use to read the audio languages, so it can never count as an extra screen on your plan."
 }
