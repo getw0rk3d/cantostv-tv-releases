@@ -1,7 +1,7 @@
 {
-  "versionCode": 168,
-  "versionName": "1.4.150",
+  "versionCode": 169,
+  "versionName": "1.4.151",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "9d2240a5134d5a483c463bac916f9695edd7b87257043862a826d9b2d73358b6",
-  "releaseNotes": "Movie and series pages now close the connection they use to read the audio languages, so it can never count as an extra screen on your plan."
+  "sha256": "ba9097c0f1f60e6bceafded47f9ad2c86d98a82b5664b5645dc383731461e6eb",
+  "releaseNotes": "Your provider's list of who is watching now shows this app as CantosTV-TV instead of VLC, so you can tell which device is using each connection."
 }
