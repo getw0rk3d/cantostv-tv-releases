@@ -1,7 +1,7 @@
 {
-  "versionCode": 170,
-  "versionName": "1.4.152",
+  "versionCode": 171,
+  "versionName": "1.4.153",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "314f6bec2e046a8121bf252ff42a57233a4b41c33b2a7216b61f18ae57c2a0c3",
-  "releaseNotes": "Movies open faster: the description in your language arrives sooner and More like this is ready sooner. When a film ends, its More like this screen is already filled in. One press DOWN now shows the whole More like this row."
+  "sha256": "2678f47586b071e684413944284e507f20ba53967323cf79962d2f478f57a945",
+  "releaseNotes": "Movies open much faster: the description and More like this now show right away. A new loading screen, a cleaner next-episode card, one press DOWN shows the whole More like this row, and trailers now play in SmartTube."
 }
