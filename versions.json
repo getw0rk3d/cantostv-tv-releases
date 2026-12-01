@@ -1,7 +1,7 @@
 {
-  "versionCode": 169,
-  "versionName": "1.4.151",
+  "versionCode": 170,
+  "versionName": "1.4.152",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "ba9097c0f1f60e6bceafded47f9ad2c86d98a82b5664b5645dc383731461e6eb",
-  "releaseNotes": "Your provider's list of who is watching now shows this app as CantosTV-TV instead of VLC, so you can tell which device is using each connection."
+  "sha256": "314f6bec2e046a8121bf252ff42a57233a4b41c33b2a7216b61f18ae57c2a0c3",
+  "releaseNotes": "Movies open faster: the description in your language arrives sooner and More like this is ready sooner. When a film ends, its More like this screen is already filled in. One press DOWN now shows the whole More like this row."
 }
