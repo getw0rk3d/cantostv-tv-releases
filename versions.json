@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "1.4.153",
+  "versionCode": 172,
+  "versionName": "1.4.154",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "2678f47586b071e684413944284e507f20ba53967323cf79962d2f478f57a945",
-  "releaseNotes": "Movies open much faster: the description and More like this now show right away. A new loading screen, a cleaner next-episode card, one press DOWN shows the whole More like this row, and trailers now play in SmartTube."
+  "sha256": "4920460e96adde723aaf16233a891a9f2315fcc228ea9b514cf497378e50420d",
+  "releaseNotes": "Switching the audio language no longer pauses the video - the new language plays right away. Backing out of the next-episode countdown keeps the show in Continue Watching, and the first card on the end screen is no longer cut off."
 }
