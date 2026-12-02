@@ -1,7 +1,7 @@
 {
-  "versionCode": 172,
-  "versionName": "1.4.154",
+  "versionCode": 173,
+  "versionName": "1.4.155",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "4920460e96adde723aaf16233a891a9f2315fcc228ea9b514cf497378e50420d",
-  "releaseNotes": "Switching the audio language no longer pauses the video - the new language plays right away. Backing out of the next-episode countdown keeps the show in Continue Watching, and the first card on the end screen is no longer cut off."
+  "sha256": "9ecf1bae651673718b076fa17663f4ad9da7660b96bb4ad02cd5c9abbe19c338",
+  "releaseNotes": "New Live TV guide: every channel shows what is on with a progress ring, and the preview and the player show the show on now, the minutes left and what comes next (it also appears when you change channel). Home now opens with your Live TV channels at the top."
 }
