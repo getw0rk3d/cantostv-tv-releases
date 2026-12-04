@@ -1,7 +1,7 @@
 {
-  "versionCode": 173,
-  "versionName": "1.4.155",
+  "versionCode": 174,
+  "versionName": "1.4.156",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "9ecf1bae651673718b076fa17663f4ad9da7660b96bb4ad02cd5c9abbe19c338",
-  "releaseNotes": "New Live TV guide: every channel shows what is on with a progress ring, and the preview and the player show the show on now, the minutes left and what comes next (it also appears when you change channel). Home now opens with your Live TV channels at the top."
+  "sha256": "96aedae469c5b577bb66b712f9d7358d582bdd755218a6d73b7b3d7f0344cb7c",
+  "releaseNotes": "New quick tips show how to get the most out of the app (see them again any time in Settings > About). Continue Watching keeps the show at the front when you back out of the next-episode countdown or leave during the end credits, on all your devices. Lengths now read the same everywhere, like 1 h 52 min."
 }
