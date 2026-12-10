@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "1.4.158",
+  "versionCode": 177,
+  "versionName": "1.4.159",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "5a2de623f4f09d296697a95c06ae606df979225e7ed2d85d0035f7b8179f73c6",
-  "releaseNotes": "Your phone can now sign this TV out (Sync my account > Your TVs), right away or in 24 hours, for example on a friend's TV. A TV signed in from the phone shows in that list at once, and signing out from the phone also removes the account's saved copy from the TV. Films remember the audio language you pick. Send to my TV works even when the TV's clock is wrong. Updated video player."
+  "sha256": "161382722723fc06619cd51221d5091bfecc19ced7ef7b0252a65fd7b5505830",
+  "releaseNotes": "Episodes now have their own picture, name and description, even where the provider sends only Episode 3, on the show page and when you hold OK on an episode."
 }
