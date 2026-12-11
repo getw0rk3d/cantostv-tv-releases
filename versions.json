@@ -1,7 +1,7 @@
 {
-  "versionCode": 178,
-  "versionName": "1.4.160",
+  "versionCode": 179,
+  "versionName": "1.4.161",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "315e9276a6c5135bdd65159ea08333953a1428eec3e890d3d8eb993377bbcd19",
-  "releaseNotes": "In the player, the Episodes list now shows each episode's picture, real name and length, marks the one playing and the ones you have watched, and its search finds episodes by name in every season. The player's title shows the episode's real name too."
+  "sha256": "e74122591a77c386b59ce65b889b30bac1b8815ba3269144c79c57afde157dc5",
+  "releaseNotes": "New in Settings: pick the audio language films and shows start in, hide or reorder the rows on Home, and give each Kids profile a bedtime and a daily limit. In Live TV, type a number on the remote to jump to that channel. After 3 episodes in a row or 4 hours without a press, the player asks if you are still watching. Paused for 5 minutes, a screensaver comes on, and after 30 minutes the TV may sleep."
 }
