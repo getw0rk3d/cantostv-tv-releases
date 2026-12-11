@@ -1,7 +1,7 @@
 {
-  "versionCode": 177,
-  "versionName": "1.4.159",
+  "versionCode": 178,
+  "versionName": "1.4.160",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "161382722723fc06619cd51221d5091bfecc19ced7ef7b0252a65fd7b5505830",
-  "releaseNotes": "Episodes now have their own picture, name and description, even where the provider sends only Episode 3, on the show page and when you hold OK on an episode."
+  "sha256": "315e9276a6c5135bdd65159ea08333953a1428eec3e890d3d8eb993377bbcd19",
+  "releaseNotes": "In the player, the Episodes list now shows each episode's picture, real name and length, marks the one playing and the ones you have watched, and its search finds episodes by name in every season. The player's title shows the episode's real name too."
 }
