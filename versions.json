@@ -1,7 +1,7 @@
 {
-  "versionCode": 180,
-  "versionName": "1.4.162",
+  "versionCode": 181,
+  "versionName": "1.4.163",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "5ba95d64bcf7ab870b16065d279ee4ff3641dc7db111fb3a0e393f130d823022",
-  "releaseNotes": "Fill in the picture menu now fills the screen with the picture itself: black bands that are part of a film, episode or channel (a wide film, an old 4:3 cartoon) are left out, and subtitles or logos inside those bands stay on screen."
+  "sha256": "20904cb10c9d7ea6fb14332e7cee7a4fe37e59415ac9b9a9ce1a1ea852b67bca",
+  "releaseNotes": "Fill in the picture menu now fills the screen as soon as you pick it. Before, on a film or episode that starts in a dark scene, Fill kept the black bands for up to a minute and then changed by itself."
 }
