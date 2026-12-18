@@ -1,7 +1,7 @@
 {
-  "versionCode": 181,
-  "versionName": "1.4.163",
+  "versionCode": 182,
+  "versionName": "1.4.164",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "20904cb10c9d7ea6fb14332e7cee7a4fe37e59415ac9b9a9ce1a1ea852b67bca",
-  "releaseNotes": "Fill in the picture menu now fills the screen as soon as you pick it. Before, on a film or episode that starts in a dark scene, Fill kept the black bands for up to a minute and then changed by itself."
+  "sha256": "c6a8abbb9fd370c4265f415ab4b1b4912707154c9fedbf298b3627f45f8373d8",
+  "releaseNotes": "The picture setting you pick (Fit, Fill, Zoom) now stays if the TV leaves the app for a while and you come back. It goes back to Fit when you close the player."
 }
