@@ -1,7 +1,7 @@
 {
-  "versionCode": 182,
-  "versionName": "1.4.164",
+  "versionCode": 183,
+  "versionName": "1.4.165",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "c6a8abbb9fd370c4265f415ab4b1b4912707154c9fedbf298b3627f45f8373d8",
-  "releaseNotes": "The picture setting you pick (Fit, Fill, Zoom) now stays if the TV leaves the app for a while and you come back. It goes back to Fit when you close the player."
+  "sha256": "6cc0b929a94cc5b80c50d2d0246e7a322bc22a7c531750884320a1710cce0518",
+  "releaseNotes": "Live TV has a full TV guide (the Guide button): the next 24 hours of every channel. Search now also finds shows in the guide: type wwe to see when it is on and on which channels. OK watches a show that is on now or sets a reminder for a later one."
 }
