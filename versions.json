@@ -1,7 +1,7 @@
 {
-  "versionCode": 183,
-  "versionName": "1.4.165",
+  "versionCode": 184,
+  "versionName": "1.4.166",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "6cc0b929a94cc5b80c50d2d0246e7a322bc22a7c531750884320a1710cce0518",
-  "releaseNotes": "Live TV has a full TV guide (the Guide button): the next 24 hours of every channel. Search now also finds shows in the guide: type wwe to see when it is on and on which channels. OK watches a show that is on now or sets a reminder for a later one."
+  "sha256": "765afb5b318ba6c505f26972f93c77261b3d37d3973e6231c678ba86dd5f9ec8",
+  "releaseNotes": "Remind me every time: in Search, hold a show from the guide and pick Remind me every time it is on, and the TV reminds you whenever it airs, on any channel. Settings > Reminders lists your reminders and the shows you follow, and stops them. Home has a new On now row with your reminders and favourite channels and what is on them right now."
 }
