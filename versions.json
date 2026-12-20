@@ -1,7 +1,7 @@
 {
-  "versionCode": 184,
-  "versionName": "1.4.166",
+  "versionCode": 185,
+  "versionName": "1.4.167",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "765afb5b318ba6c505f26972f93c77261b3d37d3973e6231c678ba86dd5f9ec8",
-  "releaseNotes": "Remind me every time: in Search, hold a show from the guide and pick Remind me every time it is on, and the TV reminds you whenever it airs, on any channel. Settings > Reminders lists your reminders and the shows you follow, and stops them. Home has a new On now row with your reminders and favourite channels and what is on them right now."
+  "sha256": "69677926ea0a83b71b657ca03cb9ddba54f8dfaae73f3c479ee8a696f5498f87",
+  "releaseNotes": "New Sports button on Live TV with the games of the day. Search shows every channel carrying a show at once. Save titles to Watch later, with their own row on Home. Pause live TV and pick up where you paused, and Night mode audio for watching late. Movie and series pages show IMDb and Rotten Tomatoes ratings, the cast (pick a name to see their other titles) and the rest of a collection. Settings: Your month shows what you watched, and Send crash reports. Translate an online subtitle into your language. Notices from CantosTV show on Home. The buttons on movie and series pages now slide instead of squeezing."
 }
