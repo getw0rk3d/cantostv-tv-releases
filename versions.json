@@ -1,7 +1,7 @@
 {
-  "versionCode": 185,
-  "versionName": "1.4.167",
+  "versionCode": 186,
+  "versionName": "1.4.168",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "69677926ea0a83b71b657ca03cb9ddba54f8dfaae73f3c479ee8a696f5498f87",
-  "releaseNotes": "New Sports button on Live TV with the games of the day. Search shows every channel carrying a show at once. Save titles to Watch later, with their own row on Home. Pause live TV and pick up where you paused, and Night mode audio for watching late. Movie and series pages show IMDb and Rotten Tomatoes ratings, the cast (pick a name to see their other titles) and the rest of a collection. Settings: Your month shows what you watched, and Send crash reports. Translate an online subtitle into your language. Notices from CantosTV show on Home. The buttons on movie and series pages now slide instead of squeezing."
+  "sha256": "089b7a1dba75d643f64938f043a8988f6e436414eee6da4a5412b805c4c1231d",
+  "releaseNotes": "Sports on Live TV now looks like the phone app: the sports folders and a button for each sport. Search and Live TV: pick a State (or a Country) to see only its channels and what is on them, for example search fox and pick New York."
 }
