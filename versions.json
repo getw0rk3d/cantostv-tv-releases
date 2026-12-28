@@ -1,7 +1,7 @@
 {
-  "versionCode": 189,
-  "versionName": "1.4.171",
+  "versionCode": 190,
+  "versionName": "1.4.172",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "b31659292fa0ce194580440ac938f8796fbd42b05b4325f083e5ebeebb2577e1",
-  "releaseNotes": "A friend can now play on your TV with their own CantosTV plan: Settings > General > A guest on this TV shows a code, they type it on their phone (hold a title, Cast, On a friend's TV), and your TV asks you before anything plays. Nothing they watch is saved here, and it turns itself off after 12 hours. The Say again button is gone from the player."
+  "sha256": "09595c1f83959a7e776bd2871af8de9f5e858344a3727e6b916e6da9b8f79bcf",
+  "releaseNotes": "The app in your team's colors: Settings > Look > Color theme. Take what you never use off Home's menu (Settings > Look > Menu). Choose how long the countdown to the next episode lasts (Settings > Playback), and when old titles leave Continue Watching (Settings > General). Games that have ended no longer say LIVE."
 }
