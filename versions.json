@@ -1,7 +1,7 @@
 {
-  "versionCode": 191,
-  "versionName": "1.4.173",
+  "versionCode": 192,
+  "versionName": "1.4.174",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "1bcee9e6cd6a253608ac9d6c60b717d343f9fafda81304d4213f688e81025ff3",
-  "releaseNotes": "Something does not play? Hold it and choose isn't working: we get it fixed and tell you here when it works. One button in the player changes between Spanish and English. Holding right on Home no longer loses the highlight. Sports: follow Formula 1, NASCAR, UFC and tennis, the playoffs as a bracket, line-ups and who scored. Watch together with a friend who has no account, or at a set day and time. On Movie night everybody votes on their phone. Hold an episode for Watched up to here. Lock the remote, and let kids earn minutes with chores. All of it is explained in Settings > About > Tips and how-to."
+  "sha256": "5ce944e5d8343466555a1b44eff53121e447e269a358fc25059d196e3fd018eb",
+  "releaseNotes": "Forgot a movie's name? In Search, write what happens in it and we find it. Movie too dark? The player's Settings have three brighter steps. Fit the picture when your TV cuts off its edges (Settings > Look). Sports: going down always works again, and another sport opens faster. Follow WWE like a team: Raw, SmackDown and NXT with their channels. Home counts the days to the big nights, like the Super Bowl. What we are repairing right now says so. All of it is explained in Settings > About > Tips and how-to."
 }
