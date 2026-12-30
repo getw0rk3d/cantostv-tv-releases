@@ -1,7 +1,7 @@
 {
-  "versionCode": 190,
-  "versionName": "1.4.172",
+  "versionCode": 191,
+  "versionName": "1.4.173",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "09595c1f83959a7e776bd2871af8de9f5e858344a3727e6b916e6da9b8f79bcf",
-  "releaseNotes": "The app in your team's colors: Settings > Look > Color theme. Take what you never use off Home's menu (Settings > Look > Menu). Choose how long the countdown to the next episode lasts (Settings > Playback), and when old titles leave Continue Watching (Settings > General). Games that have ended no longer say LIVE."
+  "sha256": "1bcee9e6cd6a253608ac9d6c60b717d343f9fafda81304d4213f688e81025ff3",
+  "releaseNotes": "Something does not play? Hold it and choose isn't working: we get it fixed and tell you here when it works. One button in the player changes between Spanish and English. Holding right on Home no longer loses the highlight. Sports: follow Formula 1, NASCAR, UFC and tennis, the playoffs as a bracket, line-ups and who scored. Watch together with a friend who has no account, or at a set day and time. On Movie night everybody votes on their phone. Hold an episode for Watched up to here. Lock the remote, and let kids earn minutes with chores. All of it is explained in Settings > About > Tips and how-to."
 }
