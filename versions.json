@@ -1,7 +1,7 @@
 {
-  "versionCode": 192,
-  "versionName": "1.4.174",
+  "versionCode": 193,
+  "versionName": "1.4.175",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "5ce944e5d8343466555a1b44eff53121e447e269a358fc25059d196e3fd018eb",
-  "releaseNotes": "Forgot a movie's name? In Search, write what happens in it and we find it. Movie too dark? The player's Settings have three brighter steps. Fit the picture when your TV cuts off its edges (Settings > Look). Sports: going down always works again, and another sport opens faster. Follow WWE like a team: Raw, SmackDown and NXT with their channels. Home counts the days to the big nights, like the Super Bowl. What we are repairing right now says so. All of it is explained in Settings > About > Tips and how-to."
+  "sha256": "c82d818d9a710e6d45fda3f3e35ffbfdfc2a529b50cb90cdd4af28415aa84edb",
+  "releaseNotes": "If a movie or episode lists a language that has no sound, the TV moves to one that does instead of staying on a black screen. Forgot a movie's name? In Search, write what happens in it and we find it. Movie too dark? The player's Settings have three brighter steps. Fit the picture when your TV cuts off its edges (Settings > Look). Sports: going down always works again, and another sport opens faster. Follow WWE like a team: Raw, SmackDown and NXT with their channels. Home counts the days to the big nights, like the Super Bowl. What we are repairing right now says so. All of it is explained in Settings > About > Tips and how-to."
 }
