@@ -1,7 +1,7 @@
 {
-  "versionCode": 194,
-  "versionName": "1.4.176",
+  "versionCode": 195,
+  "versionName": "1.4.177",
   "apkUrl": "https://github.com/getw0rk3d/cantostv-tv-releases/raw/main/CantosTV-AndroidTV.apk",
-  "sha256": "7d80b0fbf4596cf152244902cd2c9e242542298d587d1e7a1cae3c1842dc51b2",
-  "releaseNotes": "The app opens faster. Subtitles late or early? In the player: Subtitles, Sync, Line them up by ear, and press OK on the line when you hear it. In the TV guide, hold OK on a show to see when it is on again, on every channel. Pick your city in Settings > General and your ABC, NBC, CBS, FOX, Telemundo and Univision have their own row on Home. In Sports, follow all the playoffs of a league. A notice when the second half starts. And this TV can be fixed from your phone, even far away: Account > Your TVs > Fix this TV. All of it is explained in Settings > About > Tips and how-to."
+  "sha256": "b938ccdd7ee73b8c0fa983d5aff89b2192c8491fa346d7a593ae0c643225e36c",
+  "releaseNotes": "Simple mode and Kids profiles open again: the app closed by itself there. A movie or episode that stops in the middle now goes on from the same spot instead of ending or starting over. If a copy can't be played past a point, it says so and keeps your place."
 }
